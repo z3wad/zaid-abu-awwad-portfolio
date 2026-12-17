@@ -1,0 +1,9 @@
+Put your photos and project screenshots in this folder.
+
+Examples:
+- my-photo.jpg
+- ieee-event.jpg
+- project-csharp.jpg
+
+Then use the file name in index.html, for example:
+<img src="images/my-photo.jpg" alt="Zaid Abu Awwad">

@@ -1,0 +1,9 @@
+Put your MP4 videos in this folder.
+
+Example:
+- game-demo.mp4
+
+Then use this in index.html:
+<video controls>
+  <source src="videos/game-demo.mp4" type="video/mp4">
+</video>

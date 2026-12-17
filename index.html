@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Zaid Khaled Abu Awwad">
+  <title>Zaid Abu Awwad | Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="header">
+    <a class="logo" href="#home">ZA<span>²</span></a>
+    <button class="menu-button" id="menuButton" aria-label="Open menu">Menu</button>
+    <nav class="nav" id="navMenu">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#ieee">IEEE & Leadership</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero container">
+      <div class="hero-text">
+        <p class="small-title"><span class="dot"></span> Available for collaboration</p>
+        <p class="name">ZAID KHALED<br>ABU AWWAD</p>
+        <h1>Building digital <em>experiences</em> through code.</h1>
+        <p class="lead">I’m a Software Engineering student and developer passionate about web development, game
+          development, and practical technology.</p>
+        <a class="button" href="#projects">Explore my work ↓</a>
+      </div>
+
+      <!-- Replace the text below with your image when ready. See README.txt. -->
+      <div class="hero-photo placeholder-photo">
+        <span>ZA</span>
+        <small>JORDAN<br>31°57′N · 35°56′E</small>
+      </div>
+    </section>
+
+    <section id="about" class="section container">
+      <p class="section-number">01 / ABOUT</p>
+      <div class="two-columns">
+        <h2>A little <em>about me.</em></h2>
+        <div>
+          <p>I’m a Software Engineering student at Al-Isra Private University with a passion for turning ideas into
+            working digital products.</p>
+          <p>My interests extend across web development, game development, and software engineering. I enjoy learning
+            new tools and transforming concepts into practical projects.</p>
+          <p>I actively participate in technology communities, student initiatives, competitions, and collaborative
+            projects. These experiences help me grow as a communicator, teammate, leader, and problem solver.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills-section">
+      <div class="container">
+        <p class="section-number light">02 / SKILLS</p>
+        <h2>Tools for turning ideas into <em>reality.</em></h2>
+        <div class="skills-grid">
+          <article>
+            <h3>Programming</h3>
+            <p>C# · C++ · PHP · JavaScript</p>
+          </article>
+          <article>
+            <h3>Web Development</h3>
+            <p>HTML · CSS · JavaScript · PHP · MySQL · Firebase</p>
+          </article>
+          <article>
+            <h3>Software Development</h3>
+            <p>OOP · Data Structures · Algorithms · Requirements Engineering</p>
+          </article>
+          <article>
+            <h3>Game Development</h3>
+            <p>Game Programming · Game Mechanics · Interactive Experiences</p>
+          </article>
+          <article>
+            <h3>Tools</h3>
+            <p>Git · GitHub · Visual Studio · VS Code · Firebase</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section container">
+      <p class="section-number">03 / SELECTED WORK</p>
+      <h2>Projects with <em>purpose.</em></h2>
+
+      <!-- PROJECT 1: To add an image, replace the div.project-visual with: <img src="images/project-name.jpg" alt="Description"> -->
+      <article class="project">
+        <div class="project-visual academy"><span>01</span><strong>C# Study<br>Academy</strong></div>
+        <div class="project-info">
+          <p class="project-type">EDUCATIONAL WEB PROJECT</p>
+          <h3>C# Study Academy</h3>
+          <p>An educational website created to make learning C# programming easier through visual explanations and
+            structured learning content.</p>
+          <p class="tags">HTML · CSS · JavaScript · Firebase · GitHub Pages</p>
+          <a class="project-link" href="https://csharp-academy.netlify.app/" target="_blank" rel="noreferrer">Live
+            website ↗</a>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-visual bronze"><span>02</span><strong>SME<br>Rescue</strong></div>
+        <div class="project-info">
+          <p class="project-type">SOFTWARE ENGINEERING CONCEPT</p>
+          <h3>SME Rescue</h3>
+          <p>A software solution concept to help small and medium enterprises identify operational problems through
+            structured rules and algorithms.</p>
+          <p class="tags">Business Logic · Algorithms · Problem Solving</p>
+          <span class="still-going">Still going</span>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-visual camera"><span>03</span><strong>Camera<br>Control</strong></div>
+        <div class="project-info">
+          <p class="project-type">INTERACTIVE EXPERIMENT</p>
+          <h3>Camera-Based Game Control</h3>
+          <p>An experimental project exploring the possibility of controlling existing games using camera-based body and
+            hand movements.</p>
+          <p class="tags">C++ · OpenCV · MediaPipe</p>
+          <span class="still-going">Still going</span>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-visual parking"><span>04</span><strong>Smart<br>Parking</strong></div>
+        <div class="project-info">
+          <p class="project-type">WEB + IOT VISUALIZATION</p>
+          <h3>Smart Parking Occupancy Map</h3>
+          <p>A web-based exploration of how parking sensors and real-world data connect to an interactive occupancy map.
+          </p>
+          <p class="tags">Web Development · IoT Integration · Data Visualization</p>
+          <span class="still-going">Still going</span>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-visual mizan"><span>05</span><strong>MIZAN<br>PixelSite 2.0</strong></div>
+        <div class="project-info">
+          <p class="project-type">TOURISM WEB PROJECT</p>
+          <h3>درب — PixelSite 2.0</h3>
+          <p>A competition project that reimagines how people discover Jordanian tourism.</p>
+          <p class="tags">HTML · CSS · JavaScript · Firebase</p>
+          <a class="project-link" href="https://github.com/z3wad/DARB" target="_blank" rel="noreferrer">GitHub link
+            ↗</a>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-visual crime"><span>06</span><strong>The Crime<br>Mystery</strong></div>
+        <div class="project-info">
+          <p class="project-type">INTERACTIVE WEB EXPERIENCE</p>
+          <h3>The Crime Mystery</h3>
+          <p>An interactive browser-based mystery experience.</p>
+          <p class="tags">Web Development · Interactive Experience</p>
+          <a class="project-link" href="https://z3wad.github.io/the-crime-mystery/" target="_blank"
+            rel="noreferrer">Live website ↗</a>
+        </div>
+      </article>
+    </section>
+
+    <section id="ieee" class="leadership-section">
+      <div class="container">
+        <p class="section-number">04 / COMMUNITY</p>
+        <h2>Beyond <em>development.</em></h2>
+        <div class="timeline">
+          <article><span>NOW</span>
+            <div>
+              <h3>IEEE — Isra University Student Branch</h3><b>Media Representative · Membership Development Leader</b>
+              <p>Representing the branch’s voice and helping grow its community through communication, membership
+                strategies, activities, and student engagement.</p>
+            </div>
+          </article>
+          <article><span>NOW</span>
+            <div>
+              <h3>IEEE Computer Society — Isra University</h3><b>Membership Development Leader</b>
+              <p>Supporting membership growth, technical community engagement, and collaborative activities within the
+                Computer Society chapter.</p>
+            </div>
+          </article>
+          <article><span>2026</span>
+            <div>
+              <h3>IEEE Xtreme 20.0</h3><b>Student Branch Ambassador</b>
+              <p>Promoting the programming competition and supporting student participation, registration, and
+                communication.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section container">
+      <p class="section-number">05 / GALLERY</p>
+      <h2>Moments in <em>the making.</em></h2>
+      <p class="gallery-help">Put your images in the <code>images</code> folder, then replace any box below with an
+        image tag. See README.txt for a copy/paste example.</p>
+      <div class="gallery-grid">
+        <div class="gallery-item large"> Some Of My Images And Videos At IEEE Stage</div>
+        <div class="gallery-item code">while (curious) {<br>&nbsp;&nbsp;build();<br>&nbsp;&nbsp;learn();<br>}</div>
+        <div class="gallery-item image-item"><img src="images/pixlesite-img.jpeg" alt="PixelSite project preview"></div>
+        <div class="gallery-item video-item">
+          <video controls preload="metadata">
+            <source src="videos/pixlesite.mp4" type="video/mp4">
+            Your browser does not support this video.
+          </video>
+        </div>
+        <div class="gallery-item video-item">
+          <video controls preload="metadata">
+            <source src="videos/extreme.MOV" type="video/quicktime">
+            Your browser does not support this video.
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div class="container two-columns">
+        <div>
+          <p class="section-number light">06 / CONTACT</p>
+          <h2>Have an idea? <em>Let’s build it.</em></h2>
+        </div>
+        <div>
+          <p>I’m always interested in connecting with developers, collaborating on interesting projects, and exploring
+            new opportunities.</p><a class="email" href="mailto:zaidisrauni@gmail.com">zaidisrauni@gmail.com ↗</a>
+          <p class="socials"><a
+              href="https://www.linkedin.com/in/zaid-abu-awwad-19a80a369?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+              target="_blank" rel="noreferrer">LinkedIn</a><a href="https://github.com/z3wad" target="_blank"
+              rel="noreferrer">GitHub</a><a href="https://www.instagram.com/z.3wad?igsh=Y3FsbG9rZHM4dmkx"
+              target="_blank" rel="noreferrer">Instagram</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer container">Designed & Built by Zaid Abu Awwad. <a href="#home">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
